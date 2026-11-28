@@ -27,6 +27,21 @@ function Yhteys() {
             <h2 className="mt-4 text-2xl font-bold">Facebook</h2>
             <p className="mt-1 text-muted-foreground group-hover:text-foreground">facebook.com/nettisivustudiofi</p>
           </a>
+          <div className="rounded-3xl border border-border bg-card p-6">
+            <h2 className="text-sm font-semibold uppercase tracking-widest text-primary">Suorat linkit</h2>
+            <ul className="mt-3 grid gap-2 text-sm">
+              <li>
+                <a href={MAILTO} className="break-all font-medium underline underline-offset-4 hover:text-primary">
+                  {EMAIL}
+                </a>
+              </li>
+              <li>
+                <a href={FACEBOOK} target="_blank" rel="noreferrer" className="break-all font-medium underline underline-offset-4 hover:text-primary">
+                  {FACEBOOK.replace("https://www.", "")}
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
     </>
