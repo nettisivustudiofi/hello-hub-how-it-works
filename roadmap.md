@@ -8,5 +8,5 @@
 
 ## Auki
 - [ ] Julkaise sivusto, jotta siitä on jaettava verkko-osoite
-- [ ] Selvitä, mitä halutaan tehdyn用户上传etun HTML-tiedoston kanssa ("tiedosto nettisa")
+- [ ] Selvitä, mitä halutaan tehdyn lähetetyn HTML-tiedoston kanssa ("tiedosto nettisa")
 - [ ] Vaihda esimerkkipalautteet oikeisiin asiakaspalautteisiin, kun niitä tulee
