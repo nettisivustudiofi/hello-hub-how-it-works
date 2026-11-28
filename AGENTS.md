@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Shared header, footer, contact form and floating form button live in src/components/site.tsx and are mounted in __root.tsx — one place to change site-wide contact details.
+- Contact form inserts into public.contact_requests from the browser (anon insert-only RLS, no read access) — submissions stay private.
