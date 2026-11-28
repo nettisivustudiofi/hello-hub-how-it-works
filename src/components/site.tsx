@@ -29,16 +29,27 @@ const nav = [
 
 export function Logo() {
   return (
-    <Link to="/" className="font-display text-xl font-bold tracking-tight">
-      nettisivustudio<span className="text-primary">.fi</span>
+    <Link to="/" className="flex items-center gap-2.5 text-lg font-bold" aria-label="Nettisivustudio.fi">
+      <LogoMark />
+      <span>nettisivustudio<span className="text-primary">.fi</span></span>
     </Link>
+  );
+}
+
+export function LogoMark() {
+  return (
+    <svg viewBox="0 0 140 140" className="size-9 shrink-0" aria-hidden>
+      <rect width="140" height="140" rx="16" className="fill-secondary" />
+      <path d="M38 108 V52 M38 74 Q38 52 62 52 Q86 52 86 76 V108" fill="none" className="stroke-secondary-foreground" strokeWidth="14" strokeLinecap="square" strokeLinejoin="round" />
+      <rect x="98" y="94" width="14" height="14" className="fill-primary" />
+    </svg>
   );
 }
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-border/60 bg-background/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
         <Logo />
         <nav className="hidden items-center gap-7 md:flex">
@@ -81,7 +92,7 @@ export function SiteFooter() {
     <footer className="bg-secondary text-secondary-foreground">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-3">
         <div>
-          <div className="font-display text-xl font-bold">
+          <div className="text-lg font-bold">
             nettisivustudio<span className="text-primary">.fi</span>
           </div>
           <p className="mt-3 text-sm opacity-70">
@@ -252,7 +263,7 @@ function FormDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (o: b
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-h-[90vh] overflow-y-auto sm:max-w-lg">
         <DialogHeader>
-          <DialogTitle className="font-display text-2xl">Pyydä ilmainen luonnos</DialogTitle>
+          <DialogTitle className="text-2xl">Pyydä ilmainen luonnos</DialogTitle>
           <DialogDescription>Täytä lomake, niin otan yhteyttä.</DialogDescription>
         </DialogHeader>
         <ContactForm />

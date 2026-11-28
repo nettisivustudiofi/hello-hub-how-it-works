@@ -28,7 +28,7 @@ function How() {
         <ol className="grid gap-5 md:grid-cols-3">
           {steps.map((s, i) => (
             <li key={s.title} className="relative rounded-3xl border border-border bg-card p-8">
-              <span className="font-display text-6xl font-bold text-primary">{i + 1}</span>
+              <span className="inline-grid size-10 place-items-center rounded-lg bg-secondary font-bold text-secondary-foreground">{i + 1}</span>
               <h2 className="mt-4 text-2xl font-bold">{s.title}</h2>
               <p className="mt-2 text-muted-foreground">{s.text}</p>
             </li>

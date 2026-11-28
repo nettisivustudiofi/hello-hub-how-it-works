@@ -35,8 +35,8 @@ function Palvelut() {
       <section className="mx-auto grid max-w-6xl gap-6 px-5 pb-10">
         {list.map(({ icon: I, title, text, points }) => (
           <div key={title} className="grid gap-6 rounded-3xl border border-border bg-card p-8 md:grid-cols-[auto_1fr_auto] md:items-center">
-            <div className="grid size-14 place-items-center rounded-2xl bg-accent">
-              <I className="size-7 text-accent-foreground" />
+            <div className="grid size-14 place-items-center rounded-2xl bg-secondary">
+              <I className="size-7 text-primary" />
             </div>
             <div>
               <h2 className="text-2xl font-bold">{title}</h2>
